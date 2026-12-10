@@ -105,7 +105,7 @@ export function sferaShortUi() {
 }
 
 export function sferaShortServer({ page, loggedUser }) {
-  const { totalItems } = buildQuestionsHtml(SECTIONS);
+  const { totalItems } = SferaShortQuestionsHtml(SECTIONS);
 
   document.getElementById("btn-back-home")?.addEventListener("click", () => page.set("home"));
 
