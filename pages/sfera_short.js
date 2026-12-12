@@ -80,7 +80,7 @@ export function SferaShortQuestionsHtml(sections) {
     });
   });
 
-  return { html }; // Return an object to match `const { html } = ...`
+  return { html, totalItems: itemCounter - 1 };
 }
 
 export function sferaShortUi() {
